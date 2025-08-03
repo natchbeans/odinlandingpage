@@ -1,0 +1,135 @@
+.header-container {
+    background-color: #1F2937;
+    font: Roboto;
+    color: #E5E7EB;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-container {
+    border: 1px solid lightblue;
+    height: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.links {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.headerlink {
+    font-weight: lighter;
+    font-size: small;
+    margin-left: 20px;
+}
+
+.headerdetailcontainer {
+    border: 1px solid lightcoral;
+    display: flex;
+    align-items: center;
+    justify-content:space-around;
+}
+
+.introText {
+    width: 200px;
+    border: 1px solid green;
+    display: flex;
+    flex-direction: column;
+    
+    align-items: center;
+    /* font-size: 18px; */
+}
+
+.boldedtext {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+.lol {
+    height: auto;
+    width: 250px;
+}
+
+.button {
+    background-color: #3882F6;
+    color: #F9FAF8;
+    height: auto;
+    width: 100px;
+}
+
+.informationcontainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+}
+
+.images {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.randominfotext{
+    color: #1F2937;
+    font-weight: 900;
+}
+.one, .two, .three, .four {
+    border: 1px solid blue ;
+    height: 50px;
+    width: 50px;
+}
+
+.quotecontainer {
+    background-color: #E5E7EB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+}
+
+.quotebox {
+    display: flex;
+    justify-content: center;
+    width: 350px;
+}
+
+.quote {
+    font-style: light italic;
+    color: #1F2937;
+}
+
+.calltoactioncontainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+}
+
+.calltoaction {
+    background-color: #3882F6;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+
+}
+
+.words {
+    display: flex;
+    flex-direction: column;
+    color: #F9FAF8;
+}
+
+.myButton {
+    background-color: #3882F6;
+    color: #F9FAF8;
+    border: 1px solid #F9FAF8;
+    height: auto;
+    width: 100px;
+}
